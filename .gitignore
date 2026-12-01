@@ -1,3 +1,7 @@
 /旁路由信息.txt
 /dist/
 __pycache__/
+*.conf
+*.key
+*.pem
+backup-*.tar.gz

@@ -13,7 +13,7 @@
 从 [GitHub Releases](https://github.com/Icodezhan/luci-app-wireguard-manager/releases/latest) 下载 `.ipk`。在 LuCI 的 **系统 → 软件包** 上传安装包，或将它上传到路由器的 `/tmp` 后通过 SSH 安装。
 
 ```sh
-opkg install /tmp/luci-app-wireguard-manager_1.3.1-1_all.ipk
+opkg install /tmp/luci-app-wireguard-manager_1.3.2-1_all.ipk
 ```
 
 刷新 LuCI 后进入 **网络 → WireGuard 管理**。也可以直接打开 `/cgi-bin/luci/admin/network/wireguard_manager`。页面和 API 要求 root 登录，API 通过 LuCI 校验 POST 请求和会话令牌。

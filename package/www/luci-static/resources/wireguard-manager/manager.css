@@ -5,8 +5,12 @@
     --wgm-text: #f3f7ff;
     --wgm-muted: #bccbdf;
     --wgm-accent: #175ab7;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
     max-width: 78rem;
     margin-inline: auto;
+    container-type: inline-size;
     color: var(--wgm-text);
 }
 #wgm .wgm-hero {
@@ -25,6 +29,11 @@
     align-items: center;
     gap: .4em;
     margin: .2rem 0 .45rem;
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
+    color: inherit;
     font-size: clamp(1.55rem, 3vw, 2.2rem);
 }
 #wgm .wgm-hero .wgm-logo {
@@ -146,6 +155,7 @@
 }
 #wgm .wgm-peer-tools {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: flex-end;
     gap: .35rem;
@@ -325,7 +335,7 @@
     margin: .8rem auto;
     shape-rendering: crispEdges;
 }
-@media (max-width: 39rem) {
+@container (max-width: 39rem) {
     #wgm .wgm-peer {
         grid-template-columns: minmax(0, 1fr);
     }
@@ -334,6 +344,5 @@
     }
     #wgm .wgm-peer-tools {
         justify-content: flex-start;
-        flex-wrap: wrap;
     }
 }

@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 NAME = "luci-app-wireguard-manager"
-VERSION = "1.3.1-1"
+VERSION = "1.3.2-1"
 CONTROL = f"""Package: {NAME}
 Version: {VERSION}
 Architecture: all
